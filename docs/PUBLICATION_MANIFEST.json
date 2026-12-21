@@ -1,0 +1,34 @@
+{
+  "source_archive": "SWAF_MIND.zip",
+  "source_sha256": "3be386391131e9324f6765bea8496c91896a6cea0d936dd248613e822d8b7226",
+  "data_policy": "No raw or processed source datasets are distributed.",
+  "withheld_models": [
+    "manifold_NearestNeighbors.joblib",
+    "reliability_calibrator.joblib"
+  ],
+  "model_reason": "Nearest-neighbor objects retain individual scaled source input vectors; the calibrator also retains validation residuals.",
+  "prediction_exports": "Observed targets, observation-derived residuals, source-row indices and concentration-bin IDs removed.",
+  "candidate_exports": {
+    "screened_candidate_pool.csv": {
+      "original": 3999,
+      "published": 2700,
+      "withheld_observed_vectors": 1299
+    },
+    "top_30_candidate_designs.csv": {
+      "original": 30,
+      "published": 17,
+      "withheld_observed_vectors": 13
+    }
+  },
+  "workbooks": "Original workbooks withheld; they contain observed target values or source-linked candidate vectors. CSV outputs provide the public numerical results.",
+  "figures": "Original research figures retained as requested; plots visualize observations and model results.",
+  "source_transform": "Python comments and docstrings removed; source AST equivalence checked before portability edits.",
+  "results": "Historical numerical results retained, not newly computed or independently validated.",
+  "license": "No new license granted.",
+  "portability_changes": [
+    "Excel exporter uses openpyxl instead of environment-specific artifact_tool.",
+    "Full pipeline defaults to private_run/ to keep source-bearing regeneration outputs separate from the public snapshot.",
+    "Standalone MLP point-prediction CLI added."
+  ],
+  "verification": "Python compilation, comment-token checks, MLP inference, compressed random-forest inference, invalid-input rejection and publication schema checks passed. Full retraining was not rerun."
+}
