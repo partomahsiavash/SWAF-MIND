@@ -1,0 +1,17 @@
+{
+  "chosen_on": "validation RMSE (degrees); test not used for selection",
+  "selected": "MLP",
+  "seed": 42,
+  "features": [
+    "NaHCO3_ppm",
+    "NaCl_ppm",
+    "CaCl2_ppm",
+    "MgCl2_ppm",
+    "KCl_ppm",
+    "Na2SO4_ppm",
+    "Pressure_psi",
+    "Temperature",
+    "Time_hour"
+  ],
+  "normalized_y": "min-max fitted exclusively on training"
+}

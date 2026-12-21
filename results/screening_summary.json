@@ -1,0 +1,15 @@
+{
+  "total_candidates": 3999,
+  "eligible": 1600,
+  "pareto_count": 421,
+  "scenario_temperature": 65.7,
+  "scenario_pressure_psi": 739.8,
+  "scenario_time_hour": 11.13,
+  "domain_accept_rate_interpolated": 1.0,
+  "domain_accept_rate_naive_independent": 0.0,
+  "operating_gate_distance_quantile_40": 0.03591077488901705,
+  "best_candidate_predicted_deg": 68.17627525436085,
+  "shortlist_diversity_criterion_NaCl_ppm": 160.0,
+  "no_field_validation": true,
+  "no_foam_property_data": true
+}

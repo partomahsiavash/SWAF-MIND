@@ -1,0 +1,27 @@
+{
+  "feature_min": {
+    "NaHCO3_ppm": 0.0,
+    "NaCl_ppm": 1.0,
+    "CaCl2_ppm": 1.0,
+    "MgCl2_ppm": 1.0,
+    "KCl_ppm": 0.0,
+    "Na2SO4_ppm": 0.0,
+    "Pressure_psi": 29.4,
+    "Temperature": 50.0,
+    "Time_hour": 0.0
+  },
+  "feature_max": {
+    "NaHCO3_ppm": 504.0,
+    "NaCl_ppm": 143342.0,
+    "CaCl2_ppm": 94982.0,
+    "MgCl2_ppm": 81241.0,
+    "KCl_ppm": 43.0,
+    "Na2SO4_ppm": 76085.0,
+    "Pressure_psi": 2920.9,
+    "Temperature": 119.9,
+    "Time_hour": 45.65
+  },
+  "target_min_deg": 37.14,
+  "target_max_deg": 108.49,
+  "warning": "Held-out values can fall outside [0,1]. Never clip them, since that hides extrapolation."
+}

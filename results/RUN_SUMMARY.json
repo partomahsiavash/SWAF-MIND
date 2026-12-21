@@ -1,0 +1,128 @@
+{
+  "project": "SWAF-MIND",
+  "winner": "MLP",
+  "quality": {
+    "original_rows": 13032,
+    "unique_rows": 12494,
+    "duplicate_rows": 538,
+    "same_features_different_target_possible": 5,
+    "missing_values": 0,
+    "group_width_NaCl_ppm": 1000,
+    "groups": 143,
+    "synthetic_origin": "mixed/augmented; row-level provenance unavailable",
+    "group_split": {
+      "train": {
+        "n": 7528,
+        "percent": 60.25,
+        "groups": 84,
+        "min_angle": 37.14,
+        "max_angle": 108.49
+      },
+      "validation": {
+        "n": 2149,
+        "percent": 17.2,
+        "groups": 22,
+        "min_angle": 46.95,
+        "max_angle": 108.5
+      },
+      "calibration": {
+        "n": 1054,
+        "percent": 8.44,
+        "groups": 15,
+        "min_angle": 39.97,
+        "max_angle": 108.31
+      },
+      "test": {
+        "n": 1763,
+        "percent": 14.11,
+        "groups": 22,
+        "min_angle": 49.96,
+        "max_angle": 108.23
+      }
+    },
+    "correlation_feature_pair_min": 0.9976907198337246,
+    "max_abs_corr_target": 0.98543261326697
+  },
+  "split_info": {
+    "train": {
+      "n": 7528,
+      "percent": 60.25,
+      "groups": 84,
+      "min_angle": 37.14,
+      "max_angle": 108.49
+    },
+    "validation": {
+      "n": 2149,
+      "percent": 17.2,
+      "groups": 22,
+      "min_angle": 46.95,
+      "max_angle": 108.5
+    },
+    "calibration": {
+      "n": 1054,
+      "percent": 8.44,
+      "groups": 15,
+      "min_angle": 39.97,
+      "max_angle": 108.31
+    },
+    "test": {
+      "n": 1763,
+      "percent": 14.11,
+      "groups": 22,
+      "min_angle": 49.96,
+      "max_angle": 108.23
+    }
+  },
+  "uncertainty_test_coverage90": 0.892229154849688,
+  "uncertainty_test_mean_width90_deg": 0.33820976607138914,
+  "screening": {
+    "total_candidates": 3999,
+    "eligible": 1600,
+    "pareto_count": 421,
+    "scenario_temperature": 65.7,
+    "scenario_pressure_psi": 739.8,
+    "scenario_time_hour": 11.13,
+    "domain_accept_rate_interpolated": 1.0,
+    "domain_accept_rate_naive_independent": 0.0,
+    "operating_gate_distance_quantile_40": 0.03591077488901705,
+    "best_candidate_predicted_deg": 68.17627525436085,
+    "shortlist_diversity_criterion_NaCl_ppm": 160.0,
+    "no_field_validation": true,
+    "no_foam_property_data": true
+  },
+  "domain": {
+    "pca_dimension": 1,
+    "explained_variance_ratio": [
+      0.9995310023754551,
+      0.0003722140717968517,
+      5.4059296898913744e-05,
+      4.183240943514982e-05,
+      5.74553502980817e-07,
+      2.913436744906932e-07,
+      1.5353045622253514e-08,
+      8.167503080170033e-09,
+      2.4286878844817625e-09
+    ],
+    "reconstruction_cutoff_validation95": 0.005593598042300328,
+    "knn5_distance_cutoff_validation95": 0.023898750985826736,
+    "train_acceptance_fraction": 0.9232199787460149,
+    "validation_acceptance_fraction": 0.9022801302931596,
+    "calibration_acceptance_fraction": 0.7466793168880456,
+    "test_acceptance_fraction": 0.5320476460578559
+  },
+  "shap": {
+    "explanation_model": "XGBoost",
+    "n_explained": 180,
+    "status": "SHAP success"
+  },
+  "scientific_limitations": [
+    "All available rows originate from augmented/mixed dataset; original experiments unidentifiable.",
+    "Group-disjoint concentration bins are NOT study-wise independent validation.",
+    "Strong ionic/operating-feature collinearity prevents independent ion-effect claims.",
+    "Candidate screening is conditional on correlated operating variables and NOT chemical feasibility, foam stability, oil recovery, or experimental optimum.",
+    "Global interval calibration is marginal, not a guarantee of validity for new operating environments.",
+    "All outcome error metrics are reported in degrees and optionally scaled by training target range; R2 can be negative and scaled errors can exceed 1."
+  ],
+  "font_family_used": "Tinos",
+  "python": "3.13.5"
+}

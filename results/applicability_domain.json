@@ -1,0 +1,20 @@
+{
+  "pca_dimension": 1,
+  "explained_variance_ratio": [
+    0.9995310023754551,
+    0.0003722140717968517,
+    5.4059296898913744e-05,
+    4.183240943514982e-05,
+    5.74553502980817e-07,
+    2.913436744906932e-07,
+    1.5353045622253514e-08,
+    8.167503080170033e-09,
+    2.4286878844817625e-09
+  ],
+  "reconstruction_cutoff_validation95": 0.005593598042300328,
+  "knn5_distance_cutoff_validation95": 0.023898750985826736,
+  "train_acceptance_fraction": 0.9232199787460149,
+  "validation_acceptance_fraction": 0.9022801302931596,
+  "calibration_acceptance_fraction": 0.7466793168880456,
+  "test_acceptance_fraction": 0.5320476460578559
+}

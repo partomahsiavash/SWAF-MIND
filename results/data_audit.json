@@ -1,0 +1,42 @@
+{
+  "original_rows": 13032,
+  "unique_rows": 12494,
+  "duplicate_rows": 538,
+  "same_features_different_target_possible": 5,
+  "missing_values": 0,
+  "group_width_NaCl_ppm": 1000,
+  "groups": 143,
+  "synthetic_origin": "mixed/augmented; row-level provenance unavailable",
+  "group_split": {
+    "train": {
+      "n": 7528,
+      "percent": 60.25,
+      "groups": 84,
+      "min_angle": 37.14,
+      "max_angle": 108.49
+    },
+    "validation": {
+      "n": 2149,
+      "percent": 17.2,
+      "groups": 22,
+      "min_angle": 46.95,
+      "max_angle": 108.5
+    },
+    "calibration": {
+      "n": 1054,
+      "percent": 8.44,
+      "groups": 15,
+      "min_angle": 39.97,
+      "max_angle": 108.31
+    },
+    "test": {
+      "n": 1763,
+      "percent": 14.11,
+      "groups": 22,
+      "min_angle": 49.96,
+      "max_angle": 108.23
+    }
+  },
+  "correlation_feature_pair_min": 0.9976907198337246,
+  "max_abs_corr_target": 0.98543261326697
+}
