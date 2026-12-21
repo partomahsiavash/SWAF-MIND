@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="749.52125pt" height="277.777649pt" viewBox="0 0 749.52125 277.777649" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T17:07:49.632423</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 277.777649 
+L 749.52125 277.777649 
+L 749.52125 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.33875 241.684868 
+L 369.00125 241.684868 
+L 369.00125 32.734728 
+L 47.33875 32.734728 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.959773 241.684868 
+L 123.521974 241.684868 
+L 123.521974 42.684735 
+L 61.959773 42.684735 
+z
+" clip-path="url(#p5ab9eb6eb7)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 138.912524 241.684868 
+L 200.474725 241.684868 
+L 200.474725 53.369304 
+L 138.912524 53.369304 
+z
+" clip-path="url(#p5ab9eb6eb7)" style="fill: #2269a8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 215.865275 241.684868 
+L 277.427476 241.684868 
+L 277.427476 186.184903 
+L 215.865275 186.184903 
+z
+" clip-path="url(#p5ab9eb6eb7)" style="fill: #dc8a35"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 292.818026 241.684868 
+L 354.380227 241.684868 
+L 354.380227 107.36255 
+L 292.818026 107.36255 
+z
+" clip-path="url(#p5ab9eb6eb7)" style="fill: #785fa6"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mb497d6b6b0" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="92.740873" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(87.241029 254.930024)">Q1</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(78.206576 264.34093)">(n=473)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="169.693624" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(164.193781 254.930024)">Q2</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(155.159328 264.34093)">(n=430)</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="246.646376" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(241.146532 254.930024)">Q3</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(232.112079 264.34093)">(n=441)</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="323.599127" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(318.099283 254.930024)">Q4</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(309.06483 264.34093)">(n=419)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <defs>
+       <path id="m2285810be2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="244.807446" transform="rotate(-0 40.33875 244.807446)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="212.329403" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="215.451981" transform="rotate(-0 40.33875 215.451981)">0.02</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="182.973938" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="186.096516" transform="rotate(-0 40.33875 186.096516)">0.04</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="153.618473" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="156.741051" transform="rotate(-0 40.33875 156.741051)">0.06</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="124.263008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="127.385587" transform="rotate(-0 40.33875 127.385587)">0.08</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="94.907544" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="98.030122" transform="rotate(-0 40.33875 98.030122)">0.10</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="65.552079" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="68.674657" transform="rotate(-0 40.33875 68.674657)">0.12</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2285810be2" x="47.33875" y="36.196614" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="40.33875" y="39.319192" transform="rotate(-0 40.33875 39.319192)">0.14</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="18.459063" y="137.209798" transform="rotate(-90 18.459063 137.209798)">MAE (°)</text>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 47.33875 241.684868 
+L 47.33875 32.734728 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 47.33875 241.684868 
+L 369.00125 241.684868 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: start; fill: #15324a" x="18.389125" y="19.152969" transform="rotate(-0 18.389125 19.152969)">A</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="208.17" y="26.734728" transform="rotate(-0 208.17 26.734728)">Test error by Temperature quartile</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 416.33875 241.684868 
+L 738.00125 241.684868 
+L 738.00125 32.734728 
+L 416.33875 32.734728 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 430.959773 241.684868 
+L 492.521974 241.684868 
+L 492.521974 42.684735 
+L 430.959773 42.684735 
+z
+" clip-path="url(#p4e279d0916)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 507.912524 241.684868 
+L 569.474725 241.684868 
+L 569.474725 46.439724 
+L 507.912524 46.439724 
+z
+" clip-path="url(#p4e279d0916)" style="fill: #2269a8"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 584.865275 241.684868 
+L 646.427476 241.684868 
+L 646.427476 185.965798 
+L 584.865275 185.965798 
+z
+" clip-path="url(#p4e279d0916)" style="fill: #dc8a35"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 661.818026 241.684868 
+L 723.380227 241.684868 
+L 723.380227 109.529351 
+L 661.818026 109.529351 
+z
+" clip-path="url(#p4e279d0916)" style="fill: #785fa6"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="461.740873" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(456.241029 254.930024)">Q1</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(447.206576 264.34093)">(n=441)</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="538.693624" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(533.193781 254.930024)">Q2</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(524.159328 264.34093)">(n=441)</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="615.646376" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(610.146532 254.930024)">Q3</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(601.112079 264.34093)">(n=440)</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mb497d6b6b0" x="692.599127" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(687.099283 254.930024)">Q4</text>
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif" transform="translate(678.06483 264.34093)">(n=441)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_9">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="241.684868" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="244.807446" transform="rotate(-0 409.33875 244.807446)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="212.237634" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="215.360212" transform="rotate(-0 409.33875 215.360212)">0.02</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="182.7904" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="185.912978" transform="rotate(-0 409.33875 185.912978)">0.04</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="153.343166" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="156.465744" transform="rotate(-0 409.33875 156.465744)">0.06</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="123.895932" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="127.018511" transform="rotate(-0 409.33875 127.018511)">0.08</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="94.448699" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="97.571277" transform="rotate(-0 409.33875 97.571277)">0.10</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="65.001465" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="68.124043" transform="rotate(-0 409.33875 68.124043)">0.12</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m2285810be2" x="416.33875" y="35.554231" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="409.33875" y="38.676809" transform="rotate(-0 409.33875 38.676809)">0.14</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="387.459063" y="137.209798" transform="rotate(-90 387.459063 137.209798)">MAE (°)</text>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 416.33875 241.684868 
+L 416.33875 32.734728 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 416.33875 241.684868 
+L 738.00125 241.684868 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: start; fill: #15324a" x="387.389125" y="19.152969" transform="rotate(-0 387.389125 19.152969)">B</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 11px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="577.17" y="26.734728" transform="rotate(-0 577.17 26.734728)">Test error by NaCl_ppm quartile</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5ab9eb6eb7">
+   <rect x="47.33875" y="32.734728" width="321.6625" height="208.95014"/>
+  </clipPath>
+  <clipPath id="p4e279d0916">
+   <rect x="416.33875" y="32.734728" width="321.6625" height="208.95014"/>
+  </clipPath>
+ </defs>
+</svg>

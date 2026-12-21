@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="613.577812pt" height="331.543437pt" viewBox="0 0 613.577812 331.543437" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T17:07:51.010704</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 331.543437 
+L 613.577812 331.543437 
+L 613.577812 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.017812 291.764687 
+L 602.057812 291.764687 
+L 602.057812 25.264687 
+L 73.017812 25.264687 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.017812 279.651051 
+L 76.706668 279.651051 
+L 76.706668 257.626258 
+L 73.017812 257.626258 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 73.017812 252.120059 
+L 107.40532 252.120059 
+L 107.40532 230.095266 
+L 73.017812 230.095266 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 73.017812 224.589068 
+L 110.819512 224.589068 
+L 110.819512 202.564274 
+L 73.017812 202.564274 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 73.017812 197.058076 
+L 117.503789 197.058076 
+L 117.503789 175.033283 
+L 73.017812 175.033283 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 73.017812 169.527084 
+L 162.798714 169.527084 
+L 162.798714 147.502291 
+L 73.017812 147.502291 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 73.017812 141.996092 
+L 165.028679 141.996092 
+L 165.028679 119.971299 
+L 73.017812 119.971299 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 73.017812 114.465101 
+L 173.992036 114.465101 
+L 173.992036 92.440307 
+L 73.017812 92.440307 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 73.017812 86.934109 
+L 213.271567 86.934109 
+L 213.271567 64.909316 
+L 73.017812 64.909316 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 73.017812 59.403117 
+L 576.865432 59.403117 
+L 576.865432 37.378324 
+L 73.017812 37.378324 
+z
+" clip-path="url(#p6bacdab58e)" style="fill: #138f86"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mf5ab326516" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf5ab326516" x="73.017812" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="73.017812" y="305.009844" transform="rotate(-0 73.017812 305.009844)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mf5ab326516" x="154.83653" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="154.83653" y="305.009844" transform="rotate(-0 154.83653 305.009844)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mf5ab326516" x="236.655247" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="236.655247" y="305.009844" transform="rotate(-0 236.655247 305.009844)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf5ab326516" x="318.473964" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="318.473964" y="305.009844" transform="rotate(-0 318.473964 305.009844)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mf5ab326516" x="400.292681" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="400.292681" y="305.009844" transform="rotate(-0 400.292681 305.009844)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mf5ab326516" x="482.111399" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="482.111399" y="305.009844" transform="rotate(-0 482.111399 305.009844)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mf5ab326516" x="563.930116" y="291.764687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="563.930116" y="305.009844" transform="rotate(-0 563.930116 305.009844)">6</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="337.537812" y="317.865625" transform="rotate(-0 337.537812 317.865625)">Mean |SHAP| contribution (°)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="m73857e1f39" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="268.638654" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="271.761233" transform="rotate(-0 66.017812 271.761233)">Na2SO4_ppm</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="241.107663" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="244.230241" transform="rotate(-0 66.017812 244.230241)">Pressure_psi</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="213.576671" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="216.699249" transform="rotate(-0 66.017812 216.699249)">Time_hour</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="186.045679" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="189.168257" transform="rotate(-0 66.017812 189.168257)">CaCl2_ppm</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="158.514687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="161.637266" transform="rotate(-0 66.017812 161.637266)">KCl_ppm</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="130.983696" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="134.106274" transform="rotate(-0 66.017812 134.106274)">NaCl_ppm</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="103.452704" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="106.575282" transform="rotate(-0 66.017812 106.575282)">MgCl2_ppm</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="75.921712" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="79.04429" transform="rotate(-0 66.017812 79.04429)">Temperature</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m73857e1f39" x="73.017812" y="48.390721" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: end" x="66.017812" y="51.513299" transform="rotate(-0 66.017812 51.513299)">NaHCO3_ppm</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 73.017812 291.764687 
+L 73.017812 25.264687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 73.017812 291.764687 
+L 602.057812 291.764687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'Tinos', 'Liberation Serif', serif; text-anchor: middle" x="337.537812" y="19.264687" transform="rotate(-0 337.537812 19.264687)">XGBoost global SHAP attributions (correlated features)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6bacdab58e">
+   <rect x="73.017812" y="25.264687" width="529.04" height="266.5"/>
+  </clipPath>
+ </defs>
+</svg>
